@@ -5,7 +5,8 @@ export type NavigationItem = {
 
 export const siteConfig = {
   name: "Shushil Tiwari",
-  professionalTitle: "QA Engineer | Product Analyst | Digital Builder",
+  professionalTitle:
+    "QA Engineer | Product Analyst | Digital Builder| Software Tester",
   email: "tiwarisushil826@gmail.com",
   phone: "9869086252",
   location: "Pokhara, Nepal",
